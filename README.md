@@ -1,12 +1,12 @@
-# Hakemate 3.0
+<p align="center"><img src=".github/readme/banner.webp" width="100%" alt="Hakemate: Find the teammate your hackathon team is missing"></p>
+
+<p align="center"><a href="https://hakemate.vercel.app"><img src=".github/readme/live.webp" width="290" alt="Open the live site"></a></p>
 
 > **AI Teammate Finder for Hackathons**  
 > Built for International Hackathon 5.0 — Domain 4: ACE TeamUp Challenge  
 > **Team Hakemate (Rathinam Technical Campus):** Lohith K, Nigun S, John Christ S, Kumar C  
 
 Hakemate is an intelligent hackathon team-building platform designed to help students discover compatible teammates based on complementary skills, working styles, schedule availability, and event goals.
-
----
 
 ## The Website Experience
 
@@ -18,8 +18,6 @@ Hakemate provides an end-to-end journey for hackathon participants:
 * **Event-Aware Team Discovery:** Explore hackathons, find open teams, or invite builders directly matched to specific competition requirements.
 * **Collaboration Workspace:** Every team gets a dedicated collaboration hub with real-time team chat and a Kanban task board (To Do, Doing, Done).
 * **Community & Gamification:** Engage in topic hubs, share project showcases, give kudos, earn XP, unlock 24 achievement badges, and climb the leaderboard.
-
----
 
 ## How the Team DNA Matching Engine Works
 
@@ -35,8 +33,6 @@ At the heart of Hakemate is the **Team DNA Engine**, an algorithm that calculate
 
 Every recommendation provides a visual **Team DNA strand** and natural-language explanations highlighting exactly why two builders make a great pair.
 
----
-
 ## Community & Gamification
 
 To encourage ongoing collaboration and peer recognition, Hakemate incorporates game mechanics:
@@ -47,11 +43,21 @@ To encourage ongoing collaboration and peer recognition, Hakemate incorporates g
 * **Achievement Badges:** 24 tiered badges across Bronze, Silver, Gold, and Platinum tiers awarded automatically by system milestones.
 * **Activity Heatmap & Leaderboards:** Track hackathon engagement and community activity over time.
 
----
-
-## Architecture & Technology Stack
+<details>
+<summary><b>Architecture & Technology Stack</b></summary>
 
 * **Frontend:** React (Vite), SPA architecture with responsive CSS design and Lucide icons.
 * **Backend & Serverless Functions:** Node.js serverless functions handling natural-language query extraction and college search indexing.
 * **Database & Authentication:** Supabase (PostgreSQL with Row Level Security, database triggers, and pgvector embeddings).
 * **Security & Privacy:** Contact details (email, phone) remain private and unlock only after team invitations are mutually accepted. Granular Row-Level Security policies ensure all data access is strictly authenticated.
+
+</details>
+
+---
+
+<p align="center">
+  <a href="https://github.com/Amulpappu"><img src=".github/readme/more.webp" width="290" alt="More projects by Lohith"></a>
+  <a href="https://lohith-portfolio-ten.vercel.app"><img src=".github/readme/portfolio.webp" width="290" alt="See my portfolio"></a>
+</p>
+
+<p align="center">Built by <b>Lohith K</b>, B.E. CSE (Cyber Security) student at Rathinam Technical Campus. <a href="https://www.linkedin.com/in/lohith-k-b1331a3a8">LinkedIn</a></p>
