@@ -8,7 +8,13 @@
 
 Hakemate is an intelligent hackathon team-building platform designed to help students discover compatible teammates based on complementary skills, working styles, schedule availability, and event goals.
 
-## The Website Experience
+<p align="center"><picture><source media="(max-width: 600px)" srcset=".github/readme/short-phone.webp"><img src=".github/readme/short.webp" width="100%" alt="Students miss hackathons because they can&#x27;t find teammates with the right skills and free time. Scores every possible teammate out of 100 and explains why. Google sign-in, team invites, team chat and a task board. College search over about 70,000 Indian institutions."></picture></p>
+
+<h3><picture><source media="(max-width: 600px)" srcset=".github/readme/title-1-phone.webp"><img src=".github/readme/title-1.webp" width="100%" alt="A look inside"></picture></h3>
+
+<p align="center"><img src=".github/readme/look.webp" width="100%" alt="Hakemate home page with a sample match score"></p>
+
+<h3><picture><source media="(max-width: 600px)" srcset=".github/readme/title-2-phone.webp"><img src=".github/readme/title-2.webp" width="100%" alt="The Website Experience"></picture></h3>
 
 Hakemate provides an end-to-end journey for hackathon participants:
 
@@ -19,7 +25,7 @@ Hakemate provides an end-to-end journey for hackathon participants:
 * **Collaboration Workspace:** Every team gets a dedicated collaboration hub with real-time team chat and a Kanban task board (To Do, Doing, Done).
 * **Community & Gamification:** Engage in topic hubs, share project showcases, give kudos, earn XP, unlock 24 achievement badges, and climb the leaderboard.
 
-## How the Team DNA Matching Engine Works
+<h3><picture><source media="(max-width: 600px)" srcset=".github/readme/title-3-phone.webp"><img src=".github/readme/title-3.webp" width="100%" alt="How the Team DNA Matching Engine Works"></picture></h3>
 
 At the heart of Hakemate is the **Team DNA Engine**, an algorithm that calculates compatibility between students and teams on a 100-point scale:
 
@@ -33,7 +39,7 @@ At the heart of Hakemate is the **Team DNA Engine**, an algorithm that calculate
 
 Every recommendation provides a visual **Team DNA strand** and natural-language explanations highlighting exactly why two builders make a great pair.
 
-## Community & Gamification
+<h3><picture><source media="(max-width: 600px)" srcset=".github/readme/title-4-phone.webp"><img src=".github/readme/title-4.webp" width="100%" alt="Community &amp; Gamification"></picture></h3>
 
 To encourage ongoing collaboration and peer recognition, Hakemate incorporates game mechanics:
 
@@ -42,6 +48,8 @@ To encourage ongoing collaboration and peer recognition, Hakemate incorporates g
 * **XP & Levels:** Earn experience points for meaningful contributions (forming teams, sharing knowledge, endorsing peers). User level dynamically scales and renders as an avatar ring.
 * **Achievement Badges:** 24 tiered badges across Bronze, Silver, Gold, and Platinum tiers awarded automatically by system milestones.
 * **Activity Heatmap & Leaderboards:** Track hackathon engagement and community activity over time.
+
+<h3><picture><source media="(max-width: 600px)" srcset=".github/readme/title-5-phone.webp"><img src=".github/readme/title-5.webp" width="100%" alt="For developers"></picture></h3>
 
 <details>
 <summary><b>Architecture & Technology Stack</b></summary>
